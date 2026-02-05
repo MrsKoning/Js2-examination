@@ -16,7 +16,7 @@ komponentbaserad utveckling, API-hantering (väder-API) och användning av React
 Installation och start av projektet
 
 1. Öppna terminalen i Visual Code och kör följande kommando:
-2. Klona repot ➡️ git clone <repo-url>
+2. Klona repot ➡️ git clone [<repo-url>](https://github.com/MrsKoning/Js2-examination.git)
 3. Gå in i projektmappen ➡️ cd Js2-examination
 4. Installera NPM ➡️ npm install
 5. Starta servern ➡️ npm run dev
