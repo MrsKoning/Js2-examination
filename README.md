@@ -32,7 +32,7 @@ G-krav
 
 ✅ Minst 3 routes/views (Home, About, Contact + NotFound)
 
-✅ Navigation sker med Nav
+✅ Navigation sker med NavLink
 
 ✅ Appen består av flera komponenter (inte allt i App/main)
 
