@@ -6,10 +6,7 @@ Jag har byggt en React-baserad Single Page Application (SPA) och använt mig av 
 
 När man besöker hemsidan så får man en kort presentation av företaget och dess expertisområden. Trycker man sig vidare till "Om oss" får man veta lite mer om företaget och dom som arbetar på byrån. Slutligen kan man om man går in på "kontata oss"-sidan kontakta byrån via ett formulär.
 
-Sidan använder routing med ReactRouter och hämtar med useStateaktuellt väder från openweathermap.org/api
-
-Projektet är byggt med Vitemed fokus på
-komponentbaserad utveckling, API-hantering (väder-API) och användning av React Hooks.
+Sidan anänvder en tydlig routerstruktur, separata och återanvändbara komponenter med props, kontrollerade formulär med useState och robust datahämtning aktuellt väder från openweathermap.org/api med useEffect + fetch inklusive loader och felhantering
 
 ---
 
@@ -21,7 +18,7 @@ Installation och start av projektet
 4. Installera NPM ➡️ npm install
 5. Starta servern ➡️ npm run dev
 6. När servern körs visas en lokal adress i terminalen.
-   Öppna webbläsaren och gå till:
+   Öppna webbläsaren genom att klicka på länken och gå till:
    ....//localhost:51xx/ (kan hända att du får andra siffror i slutet av länken)
 
 ---
